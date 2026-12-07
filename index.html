@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f8">
+  <meta name="description" content="Moneyday is a calmer way to see your spending, balances, and goals in one place.">
+  <title>Moneyday — your money, in a good place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview" aria-label="Moneyday home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>moneyday<span class="brand-period">.</span></span>
+      </a>
+
+      <div class="workspace-label">YOUR MONEY</div>
+      <nav class="nav-list">
+        <button class="nav-item is-active" data-page="Overview"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><span>Overview</span></button>
+        <button class="nav-item" data-page="Activity"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/><circle cx="18" cy="17" r="2.5"/></svg></span><span>Activity</span></button>
+        <button class="nav-item" data-page="Budgets"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5h16M6.5 16V9M12 16V4.5M17.5 16v-4"/><circle cx="6.5" cy="7" r="1"/><circle cx="17.5" cy="10" r="1"/></svg></span><span>Budgets</span></button>
+        <button class="nav-item" data-page="Goals"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span><span>Goals</span></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="side-tip">
+          <div class="tip-sun" aria-hidden="true">✳</div>
+          <p class="tip-title">A little progress<br>goes a long way.</p>
+          <p class="tip-copy">You’re on track to reach your travel goal 2 months early.</p>
+          <button class="tip-link" data-page="Goals">See your goals <span>↗</span></button>
+        </div>
+        <button class="profile-button" aria-label="Open profile settings">
+          <span class="avatar">JD</span><span class="profile-copy"><strong>Jamie Dawson</strong><small>Personal account</small></span><span class="profile-more">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> moneyday<span class="brand-period">.</span></div>
+        <div class="breadcrumb"><span>My money</span><span class="crumb-divider">/</span><strong id="pageTitle">Overview</strong></div>
+        <div class="top-actions">
+          <span class="sync-status"><i></i> All accounts updated</span>
+          <button class="icon-button notification-button" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><b></b></button>
+          <button class="avatar top-avatar" aria-label="Open profile settings">JD</button>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="welcome-row" id="overview">
+          <div>
+            <p class="date-label" id="todayLabel">MONDAY, OCTOBER 21</p>
+            <h1>Good morning, Jamie <span class="wave" aria-hidden="true">✳</span></h1>
+            <p class="welcome-subtitle">Here’s how your money is doing.</p>
+          </div>
+          <button class="primary-button" id="addTransaction"><span class="plus">＋</span> Add transaction</button>
+        </section>
+
+        <section class="overview-grid" aria-label="Money overview">
+          <article class="balance-card">
+            <div class="balance-topline"><span class="balance-kicker">TOTAL BALANCE</span><button class="balance-menu" aria-label="Balance options">•••</button></div>
+            <div class="balance-amount">$24,680<span>.42</span></div>
+            <div class="balance-change"><span class="change-pill">↗ 8.2%</span><span>this month</span></div>
+            <div class="balance-chart" aria-label="Balance trending upward over the last 30 days">
+              <svg viewBox="0 0 700 112" preserveAspectRatio="none" role="img" aria-hidden="true">
+                <defs><linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#66e2c0" stop-opacity=".27"/><stop offset="1" stop-color="#66e2c0" stop-opacity="0"/></linearGradient></defs>
+                <path class="chart-area" d="M0 91 C35 84 36 88 69 75 S112 85 141 66 S181 70 211 61 S246 67 278 52 S314 58 347 45 S389 61 423 39 S469 46 498 33 S540 51 572 25 S617 41 650 18 S682 23 700 7 V112 H0Z"/>
+                <path class="chart-line" d="M0 91 C35 84 36 88 69 75 S112 85 141 66 S181 70 211 61 S246 67 278 52 S314 58 347 45 S389 61 423 39 S469 46 498 33 S540 51 572 25 S617 41 650 18 S682 23 700 7"/>
+                <circle cx="700" cy="7" r="4" class="chart-dot"/>
+              </svg>
+              <div class="chart-dates"><span>SEP 22</span><span>SEP 29</span><span>OCT 06</span><span>OCT 13</span><span>TODAY</span></div>
+            </div>
+            <div class="balance-footer"><span><i class="account-dot dot-checking"></i> Checking <strong>$8,420.16</strong></span><span><i class="account-dot dot-savings"></i> Savings <strong>$16,260.26</strong></span><button class="link-button" id="accountsButton">View accounts <span>↗</span></button></div>
+          </article>
+
+          <article class="spending-card panel">
+            <div class="panel-heading"><div><p class="eyebrow">YOUR MONTH</p><h2>Spending</h2></div><button class="select-button" id="spendingPeriod">This month <span>⌄</span></button></div>
+            <div class="spending-number">$2,846<span>.90</span></div>
+            <p class="spending-note"><span class="under-budget">↓ 12%</span> less than last month</p>
+            <div class="spend-chart-wrap">
+              <div class="spend-donut" role="img" aria-label="Spending by category: home 38%, food 26%, transport 16%, other 20%"><div class="donut-center"><strong>$2.8k</strong><small>spent</small></div></div>
+              <div class="legend-list">
+                <div><i class="legend-dot home"></i><span>Home</span><strong>$1,082</strong></div>
+                <div><i class="legend-dot food"></i><span>Food</span><strong>$740</strong></div>
+                <div><i class="legend-dot transport"></i><span>Transport</span><strong>$455</strong></div>
+                <div><i class="legend-dot other"></i><span>Other</span><strong>$570</strong></div>
+              </div>
+            </div>
+            <button class="text-link" data-page="Budgets">See spending breakdown <span>↗</span></button>
+          </article>
+        </section>
+
+        <section class="lower-grid">
+          <article class="activity-card panel" id="activity">
+            <div class="section-heading"><div><p class="eyebrow">THE LATEST</p><h2>Recent activity</h2></div><button class="text-link desktop-link" data-page="Activity">View all <span>↗</span></button></div>
+            <div class="transaction-list" id="transactionList" aria-live="polite">
+              <div class="day-label">TODAY <span>OCT 21</span></div>
+              <div class="transaction" data-category="Food"><div class="merchant-icon icon-coffee">☕</div><div class="transaction-main"><strong>Blue Bottle Coffee</strong><span>Food & dining · 9:41 AM</span></div><strong class="transaction-amount">−$6.80</strong></div>
+              <div class="transaction" data-category="Income"><div class="merchant-icon icon-salary">↙</div><div class="transaction-main"><strong>Northstar Studio</strong><span>Income · 8:15 AM</span></div><strong class="transaction-amount positive">+$3,250.00</strong></div>
+              <div class="day-label earlier">YESTERDAY <span>OCT 20</span></div>
+              <div class="transaction" data-category="Shopping"><div class="merchant-icon icon-shop">▣</div><div class="transaction-main"><strong>Uniqlo</strong><span>Shopping · 4:28 PM</span></div><strong class="transaction-amount">−$58.90</strong></div>
+              <div class="transaction" data-category="Home"><div class="merchant-icon icon-home">⌂</div><div class="transaction-main"><strong>Whole Foods Market</strong><span>Groceries · 1:12 PM</span></div><strong class="transaction-amount">−$42.16</strong></div>
+              <div class="transaction" data-category="Transport"><div class="merchant-icon icon-ride">↗</div><div class="transaction-main"><strong>Lyft</strong><span>Transport · 11:03 AM</span></div><strong class="transaction-amount">−$18.40</strong></div>
+            </div>
+            <button class="text-link mobile-link" data-page="Activity">View all activity <span>↗</span></button>
+          </article>
+
+          <div class="right-column">
+            <article class="budget-card panel" id="budgets">
+              <div class="section-heading compact"><div><p class="eyebrow">GOOD TO KNOW</p><h2>Monthly budget</h2></div><button class="mini-arrow" aria-label="View budget details" data-page="Budgets">↗</button></div>
+              <div class="budget-summary"><strong>$2,846</strong><span>of $4,000</span></div>
+              <div class="progress-track"><div class="progress-fill" style="width:71%"></div></div>
+              <div class="budget-foot"><span>$1,154 left to spend</span><span>71%</span></div>
+              <div class="budget-nudge"><span class="nudge-icon">✳</span><p>You’re spending <strong>steadily</strong> this month. Keep it up.</p></div>
+            </article>
+
+            <article class="goal-card" id="goals">
+              <div class="goal-content"><div class="goal-top"><span class="goal-icon">✈</span><span class="goal-tag">ON TRACK</span></div><p class="goal-label">YOUR NEXT BIG THING</p><h3>Summer in Portugal</h3><p class="goal-progress"><strong>$3,840</strong> saved <span>of $5,000</span></p><div class="goal-track"><span></span></div><button class="goal-link" data-page="Goals">Keep the momentum <span>↗</span></button></div>
+              <div class="goal-orbit orbit-one"></div><div class="goal-orbit orbit-two"></div><div class="goal-orbit orbit-three"></div>
+            </article>
+          </div>
+        </section>
+        <footer class="page-footer"><span>Your money is private and protected.</span><span>Demo experience · <a href="#privacy">Privacy</a></span></footer>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="transaction-dialog" id="transactionDialog">
+    <form method="dialog" class="dialog-form" id="transactionForm">
+      <div class="dialog-top"><div><p class="eyebrow">KEEP YOUR PICTURE CURRENT</p><h2>Add a transaction</h2></div><button class="dialog-close" value="cancel" aria-label="Close">×</button></div>
+      <label>Description<input name="description" required maxlength="40" placeholder="e.g. Dinner with friends"></label>
+      <div class="form-row"><label>Amount<input name="amount" required type="number" min="0.01" step="0.01" placeholder="0.00"></label><label>Type<select name="type"><option value="expense">Expense</option><option value="income">Income</option></select></label></div>
+      <label>Category<select name="category"><option>Food</option><option>Home</option><option>Transport</option><option>Shopping</option><option>Income</option><option>Other</option></select></label>
+      <button class="primary-button dialog-submit" type="submit">Save transaction</button>
+      <p class="dialog-note">Your changes are saved for this session only.</p>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
